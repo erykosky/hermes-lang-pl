@@ -529,10 +529,7 @@ libText.terminalSetup.settingsPathUnknown: "Nie można ustalić ścieżki ustawi
 libText.terminalSetup.summaryIn: "{0} w {1}"
 libText.text.argsLabel: "Argumenty"
 libText.text.clarifyAnswered: "✓ {0} → {1}"
-libText.text.clarifyBatchHead: "pytanie (pytań: {0})"
-libText.text.clarifyBatchReason: "({0})"
 libText.text.clarifyHead: "pytanie {0}"
-libText.text.clarifyNoSelection: "({0} — brak wyboru)"
 libText.text.clarifyUnanswered: "· {0} (brak odpowiedzi)"
 libText.text.errorLabel: "Błąd"
 libText.text.omittedChars: "[{0}; pominięto znaków: {1}]"
@@ -649,18 +646,11 @@ pickers.session.title: "Sesje"
 
 prompt.approval.always: "Zezwalaj zawsze"
 prompt.approval.deny: "Odrzuć"
-prompt.approval.moreLines: "… +{0} wierszy więcej (pełny tekst powyżej)"
 prompt.approval.once: "Zezwól jednorazowo"
 prompt.approval.session: "Zezwól na tę sesję"
 prompt.approval.title: "⚠ wymagane zatwierdzenie"
-prompt.clarify.back: "wstecz"
-prompt.clarify.batchHint: "↑/↓ wybierz · Enter {0} · Tab/Shift+Tab zmień pytanie · Esc/Ctrl+C anuluj"
-prompt.clarify.batchTypingHint: "Enter {0} · Esc wstecz"
-prompt.clarify.cancel: "anuluj"
 prompt.clarify.confirmAndContinue: "potwierdź i kontynuuj"
-prompt.clarify.ctrlCCancel: "Ctrl+C anuluj"
 prompt.clarify.lockAnswer: "zatwierdź odpowiedź"
-prompt.clarify.macClipboardHint: "Cmd+C kopiuj · Cmd+V wklej · Ctrl+C anuluj"
 prompt.clarify.other: "Inne (wpisz własną odpowiedź)"
 prompt.clarify.skipped: "(pominięto)"
 prompt.clarify.typingHint: "Enter wyślij · Esc {0} ·"
@@ -1272,3 +1262,307 @@ userMessages.turn.layer.streaming.hintNoRetry: "Wybierz inny model przez /model.
 userMessages.turn.layer.streaming.title: "Połączenie z dostawcą modelu zerwało się w trakcie odpowiedzi"
 userMessages.turn.notAnswered: "{0}. Twoja wiadomość nie otrzymała odpowiedzi."
 userMessages.turn.withProvider: "{0} ({1})"
+billing:
+  keepGoing:
+    body: Korzystaj z kredytów po wyczerpaniu limitu w pakiecie.
+    offLine: 'Praca na kredytach: wyłączona (Hermes czeka na odnowienie limitu)'
+    offNote: 'Wył.: Hermes czeka na odnowienie limitu.'
+    onLine: 'Praca na kredytach: włączona (po wyczerpaniu limitu w pakiecie)'
+    rowTurnOff: 'Praca na kredytach: wyłącz'
+    rowTurnOn: 'Praca na kredytach: włącz'
+    title: Kontynuować pracę na kredytach?
+    turnOn: Włącz
+    turnedOff: ✅ Praca na kredytach wyłączona. Hermes czeka na odnowienie limitu.
+    turnedOn: ✅ Praca na kredytach włączona. Kredyty będą używane po wyczerpaniu limitu w pakiecie.
+canonical:
+  controls:
+    compressed: ✓ Zapis rozmowy skompresowany
+    compressedStale: Skompresowany zapis rozmowy jest nieaktualny; otwórz sesję ponownie
+    identityUnavailable: Brak tożsamości wykonawczej sesji; połącz ponownie przed edycją
+    launchToolsets: 'Zestawy narzędzi ustalone przy uruchomieniu sesji: {0}'
+    modelUsage: 'Użycie: /model <model> [--provider <provider>] [--session]'
+    notAvailable: /{0} nie jest jeszcze dostępne na współdzielonym gatewayu
+    retryUnsupported: '/retry: ponawianie nie obsługuje multimediów ani nieznanych elementów treści'
+    unsupportedModelOption: 'Nieobsługiwana opcja modelu kanonicznego: {0}'
+  images:
+    noOwnerPath: Przesyłanie obrazu nie zwróciło ścieżki właściciela
+    notFound: 'Nie znaleziono obrazu: {0}'
+    tooLarge: Obraz przekracza limit przesyłania 20 MiB
+    unsupported: 'Nieobsługiwany obraz: oczekiwano danych w formacie PNG, JPEG, GIF lub WebP'
+  launch:
+    invalidToolProgress: 'Nieprawidłowa wartość HERMES_TUI_TOOL_PROGRESS: {0}'
+    noSourcePolicy: Gateway nie obsługuje zasad sesji {0}; zaktualizuj lub uruchom ponownie gateway
+    noTuiPolicy: Gateway nie obsługuje zasad sesji TUI; zaktualizuj lub uruchom ponownie gateway
+    unsupportedOptions: 'Gateway nie obsługuje opcji uruchamiania TUI: {0}'
+    unsupportedSessionOptions: 'Gateway nie obsługuje tych opcji sesji: {0}'
+  queue:
+    clipboardImageFailed: 'Nie udało się użyć obrazu ze schowka: {0}'
+    discardFailed: 'Nie udało się odrzucić: {0}'
+    imagesNotRestored: 'Nie dołączono ponownie obrazów z edytowanego promptu ({0}): szkic się zmienił'
+    invalidRecord: 'Nieprawidłowy wpis oczekującej wiadomości: {0}'
+    journalCleanupFailed: 'Wiadomość dostarczona; nie udało się wyczyścić dziennika: {0}'
+    lostRow: '[Wstrzymano: utracono przy restarcie · ↑ wybierz, Ctrl+X odrzuć] {0}'
+    notSavedDraftKept: 'Nie zapisano wiadomości: {0} — zachowano szkic'
+    notSavedOrderNotRestored: 'Nie zapisano wiadomości: {0} — zachowano kolejkę, ale nie udało się przywrócić zapisanej kolejności'
+    notSavedQueueKept: 'Nie zapisano wiadomości: {0} — zachowano kolejkę'
+    pasteNotApplied: 'Pominięto wklejenie: szkic, do którego wklejano, już nie istnieje'
+    serverRow: '[{0}] {1}'
+    statusInputNotSaved: Nie zapisano wiadomości
+    unconfirmedPrefix: '[Brak potwierdzenia · Alt+K ponów] '
+    unknownExecution: Nieznany stan wykonania — użyj Ctrl+X, aby odrzucić przed ponowieniem
+  submit:
+    admissionNotConfirmed: Nie potwierdzono przyjęcia — wiadomość zachowana; użyj Alt+K, aby ponowić z tą samą tożsamością
+    busyTextOnly: W trakcie pracy można wysłać tylko korektę tekstową — obraz zachowano; wyślij go przez /queue
+    correction: 'Korekta: {0}'
+    correctionRejected: Korekta odrzucona — wiadomość zachowana
+    deliveryNotResent: Brak potwierdzenia dostarczenia — sprawdź sesję przed wysłaniem nowej wiadomości; zachowanej wiadomości nie wysłano ponownie
+    executionUnconfirmed: 'Nie potwierdzono stanu wykonania: {0}'
+    imageNotSubmitted: 'Nie wysłano obrazu: {0} — wiadomość zachowana'
+    inputRetained: 'Wiadomość zachowana: {0} — Alt+K ponawia to samo zgłoszenie'
+    interruptFailed: 'Nie udało się przerwać: {0}'
+    legacyDelivery: Trwałe przyjmowanie wiadomości niedostępne w tej sesji — wysyłanie w starszym trybie
+    legacyUnconfirmed: Brak potwierdzenia dostarczenia w starszym trybie — wiadomość zachowana; sprawdź sesję przed wysłaniem nowej
+    legacyUnconfirmedWith: 'Brak potwierdzenia dostarczenia w starszym trybie: {0} — wiadomość zachowana; sprawdź sesję przed wysłaniem nowej'
+    startupQuerySwitched: 'Pominięto zapytanie startowe: zmieniła się aktywna sesja'
+    statusAdmissionUnconfirmed: Brak potwierdzenia przyjęcia
+    statusDeliveryUnconfirmed: Brak potwierdzenia dostarczenia
+    statusImageNotSubmitted: Nie wysłano obrazu
+chatBits:
+  messageLine:
+    pasteSection: 'Wklejony tekst #{0}'
+    pasteSectionHideHint: 'Wiersze: {0} · kliknij lub użyj Ctrl+P, aby ukryć'
+    pasteSectionShowHint: 'Wiersze: {0} · kliknij lub użyj Ctrl+P, aby pokazać'
+composer:
+  pasteCollapseHint: Edycja wklejonego tekstu · Ctrl+P zwiń
+  pasteExpandHint: Ctrl+P rozwiń wklejony tekst do odczytu / edycji
+connection:
+  header:
+    account: '{0} · {1}'
+  launch:
+    connectsTo: 'Łączy się z: {0}'
+    env: 'Zmienne środowiskowe: {0}'
+    previously: 'Poprzednio: {0}'
+    runs: 'Uruchamia: {0}'
+    scrollHint: ({0}-{1}/{2} · PgUp/PgDn)
+    workingDir: 'Katalog roboczy: {0}'
+  namedAccount: Hermes nadał temu kontu {0} nazwę „{1}”. Możesz ją zmienić w dowolnej chwili.
+  verb:
+    disable: Wyłącz
+    remove: Usuń
+    update: Aktualizuj
+connectors:
+  add:
+    name: Nadaj nazwę nowemu kontu {0}
+    nameHint: Enter połącz · Esc anuluj
+    noApps: Brak konektorów do dodania.
+    pickApp: Do której aplikacji dodać konto?
+    pickHint: ↑/↓ zaznacz · Enter wybierz · Esc anuluj
+  empty: Nie ma jeszcze kont konektorów. Naciśnij a, aby dodać konto.
+  hint: r zmień nazwę · a dodaj · c połącz ponownie · x usuń · Tab wycofane · Esc/q zamknij
+  hintHealthy: r zmień nazwę · a dodaj · x usuń · Tab wycofane · Esc/q zamknij
+  link:
+    hint: Enter otwórz w przeglądarce · Esc przerwij oczekiwanie
+    reconnectTitle: Połącz ponownie konto {0} „{1}”
+    title: Połącz konto {0} „{1}”
+    waiting: Oczekiwanie na zakończenie w przeglądarce…
+    starting: Uruchamianie…
+  loading: Ładowanie kont…
+  notice:
+    connected: Połączono konto {0} „{1}”.
+    nameInvalid: 'Użyj 1-32 znaków: małych liter, cyfr lub -. Zacznij od litery lub cyfry.'
+    nameTaken: Ta nazwa jest już zajęta.
+    notConnected: Nie udało się połączyć z {0}. Spróbuj ponownie.
+    removed: Usunięto konto {0} „{1}”.
+    renamed: Zmieniono nazwę na „{1}” ({0}).
+    retiredNoReconnect: Nie można ponownie połączyć wycofanego konta. Dodaj inne konto.
+    stopped: Przerwano oczekiwanie. Link nadal działa, dopóki nie wygaśnie.
+    waitEnded: 'Przerwano oczekiwanie: link wygasł. Stan konta sprawdzisz na liście.'
+    browserDidNotOpen: Przeglądarka się nie otworzyła. Skopiuj link powyżej.
+  remove:
+    confirm: Usunąć konto {0} „{1}”? Hermes zostanie z niego wylogowany.
+  rename:
+    hint: Enter zapisz · Esc anuluj
+    title: Zmień nazwę konta {0} „{1}”
+  retiredFolded: 'Wycofane konta: {0} (Tab: pokaż)'
+  retiredShown: 'Widoczne wycofane konta: {0} (Tab: ukryj)'
+  status:
+    expired: Wygasło
+    inactive: Nieaktywne
+    pending: Oczekuje
+    retired: Wycofane
+    revoked: Unieważnione
+    active: aktywne
+    failed: niepowodzenie
+  title: Konta konektorów
+  unnamedTag: (Bez nazwy)
+  errorLine: 'błąd: {0}'
+hints:
+  pasteExpand: Rozwiń lub zwiń wklejkę (gdy w edytorze ich brak, dotyczy wysłanych)
+  rewindPicker: Gdy edytor jest pusty i nic nie trwa, naciśnij Esc dwa razy, by wybrać wcześniejszy prompt do edycji (/rewind)
+libText:
+  billingDialog:
+    limitCreditsAdd: Lub doładuj saldo poleceniem /billing topup.
+    limitCreditsBoth: Lub doładuj saldo i włącz opcję „Kontynuuj” w /billing topup.
+    limitCreditsUse: Lub włącz opcję „Kontynuuj” w /billing topup, by korzystać z salda.
+    limitOpenTopup: Otwórz /billing topup
+    limitSwitchTo: Przełącz na {0}
+    limitTitle: Osiągnięto limit
+  text:
+    clarifyReason: ({0})
+    clarifyBatchHead: 'pytanie (pytań: {0})'
+    clarifyNoSelection: ({0} — brak wyboru)
+    clarifyBatchReason: ({0})
+pickers:
+  model:
+    plan:
+      basis: 1× = cena modelu {0}
+      limitNames:
+        day: Dzienny
+        month: Miesięczny
+        top_tier: Miesięczny dla dużych modeli
+        week: Tygodniowy
+      limitReached: 'Osiągnięto limit: {0}'
+      limitThenCredits: Płatne modele korzystają teraz z salda (płatność za zużycie)
+      limitThenCreditsLarge: Duże modele korzystają teraz z salda (płatność za zużycie)
+      limitThenWait: Do tego czasu tylko darmowe modele
+      limitThenWaitLarge: Do tego czasu duże modele są niedostępne
+      resetsIn: Reset za {0}
+      sectionOther: Inne modele
+      sectionRecommended: Polecane
+      free: Free
+  session:
+    errors:
+      notAttached: Ten widok nie jest połączony z tą sesją — niczego nie zamknięto
+prompt:
+  approval:
+    pageEnd: 'Wiersze {0}–{1} z {2} (koniec) · v: wróć na początek'
+    pageMore: 'Wiersze {0}–{1} z {2} · v: zobacz resztę przed wyborem'
+    tell: Nie, powiedz Hermesowi, co ma zrobić zamiast tego
+    tellHint: 'Wpisz, co Hermes ma zrobić zamiast tego · Enter: odrzuć i wyślij · Esc: wróć'
+    moreLines: … +{0} wierszy więcej (pełny tekst powyżej)
+  clarify:
+    hint: '↑/↓: wybierz · Enter: {0} · Tab/Shift+Tab: zmień pytanie · Esc/Ctrl+C: anuluj'
+    toggle: 'Space: przełącz'
+    back: wstecz
+    batchTypingHint: Enter {0} · Esc wstecz
+    macClipboardHint: Cmd+C kopiuj · Cmd+V wklej · Ctrl+C anuluj
+    batchHint: ↑/↓ wybierz · Enter {0} · Tab/Shift+Tab zmień pytanie · Esc/Ctrl+C anuluj
+    cancel: anuluj
+    ctrlCCancel: Ctrl+C anuluj
+  rewind:
+    browse: 'Historia rozmowy · ↑↓/jk: przewiń · ←→/hl: prompty · ↵: edytuj · f: rozgałęź · Esc: wróć'
+    pending: '↺ Edycja promptu {0} — Enter: cofnij do tego miejsca i wyślij · Esc Esc: anuluj'
+    prime: Naciśnij Esc ponownie, by edytować poprzednią wiadomość
+secure:
+  vault:
+    codeHint: 'Kod trafia tylko na stronę · model go nie widzi · Esc: pomiń'
+    codeTitle: Kod weryfikacyjny dla {0}
+    saveIdentifierHint: 'E-mail lub nazwa użytkownika · potem hasło · Esc lub puste pole: pomiń zapis'
+    savePasswordHint: Ukryte · szyfrowane na tym komputerze dla {0} · model go nie widzi
+    savePasswordTitle: Hasło dla {0}
+    saveTitle: Zapisz dane logowania do {0}
+session:
+  common:
+    interpolationFailed: 'Nie wysłano: nie udało się wykonać {!…} ({0}) — zachowano wpisany tekst'
+  input:
+    codeSkipped: Pominięto kod weryfikacyjny dla {0}
+    loginNotSaved: Nie zapisano danych logowania do {0}
+  lifecycle:
+    backgroundFinished: 'Sesja „{0}” w tle zakończyła turę · Ctrl+X: przełącz'
+    backgroundWaiting: 'Sesja „{0}” w tle czeka na odpowiedź · Ctrl+X: przełącz'
+  status:
+    saveLogin: Zapisz dane logowania do {0}
+    verificationCode: Kod weryfikacyjny dla {0}
+slash:
+  retired: Polecenie `/{0}` zastąpiono przez `/{1}`.
+slashCmd:
+  core:
+    busy:
+      compressing: Sesja zajęta — trwa /compress. Po zakończeniu uruchom /{0}.
+      replying: Sesja zajęta — Hermes nadal odpowiada. Przerwij odpowiedź (przycisk „Zatrzymaj” lub Ctrl+C w terminalu), a potem uruchom /{0}.
+    clear:
+      previousKeptRunning: 'Rozpoczęto nową sesję · poprzednia działa w tle (Ctrl+X: przełącz)'
+    help:
+      connectors: Zarządzaj kontami konektorów (zmień nazwę, dodaj konto, połącz ponownie, usuń)
+    queue:
+      alreadyStarted: Pozycja {0} jest już wykonywana w wysłanej wersji.
+      clearedOne: 'Usunięto z kolejki: {0}.'
+      clearedOther: 'Usunięto z kolejki: {0}.'
+      empty: Kolejka jest pusta.
+      gatewayFifo: Gateway wykonuje prompty w kolejności wysłania. Zamiast przenosić pozycję, edytuj ją lub usuń.
+      moveOutOfRange: 'Pozycja docelowa poza zakresem. Pozycji w kolejce: {0}'
+      moved: Przeniesiono pozycję {0} na miejsce {1}.
+      notFound: 'Brak pozycji {0}. Pozycji w kolejce: {1}'
+      pendingHeader: 'Kolejka (oczekuje: {0}):'
+      removed: 'Usunięto pozycję {0}: {1}'
+      updated: 'Zaktualizowano pozycję {0}: {1}'
+      usage: 'Użycie: /queue <prompt> | /queue list | /queue edit N <prompt> | /queue rm N | /queue move FROM TO | /queue clear'
+      usageAdd: 'Użycie: /queue add <prompt>'
+      usageEdit: 'Użycie: /queue edit <number> <new prompt>'
+      usageMove: 'Użycie: /queue move <from> <to>'
+      usageRemove: 'Użycie: /queue rm <number>'
+    rewind:
+      cancelled: ↺ Anulowano cofanie. Niczego nie usunięto.
+      done: 'Cofnięto do promptu {0} (usunięte wiadomości: {1})'
+      editNotSent: '↺ Nie wysłano zmian: sesja zmieniła się przed cofnięciem, więc niczego nie usunięto (↑: przywołaj tekst)'
+      editNotSentUnknown: '↺ Nie wysłano zmian: sesja zmieniła się w trakcie cofania, które mogło się wykonać. Sprawdź tę sesję (↑: przywołaj tekst)'
+      forked: Utworzono odgałęzienie sprzed promptu {0} — edytuj prompt i naciśnij Enter, by wysłać
+      imagesKeptAsNotes: 'Nie dołączono ponownie obrazów ({0}): brak dostępu do plików gatewaya na tym komputerze. W tekście pozostawiono wzmianki o obrazach.'
+      noPrevious: Brak wcześniejszej wiadomości do edycji.
+      nothing: Nie ma do czego się cofnąć
+      unsupported: Polecenie /rewind wymaga współdzielonego gatewaya (hermes serve)
+    save:
+      legacyRefused: 'Nie zapisano: ten gateway nie obsługuje /save export (starsza wersja lub sidecar bez kontroli nad sesją). Nie może zapisać kopii z ukrytymi danymi, z własną nazwą ani w formacie md/html. Połącz się z gatewayem obsługującym sesję lub zaktualizuj go. Samo /save zapisze surowy JSON na hoście gatewaya.'
+      savedOnHost: 'Zapisano rozmowę jako surowy JSON na hoście gatewaya: {0}'
+  ops:
+    pluginsUpdate:
+      current: = Już aktualne
+      failed: ✗ Niepowodzenie
+      needsReview: '! Do sprawdzenia'
+      none: Brak aktualizacji wtyczek.
+      review: Sprawdź je w terminalu poleceniem `hermes plugins update <name>`.
+      running: Sprawdzanie aktualizacji zainstalowanych wtyczek…
+      skipped: 'Pominięto {0}: {1}'
+      title: 'Aktualizacje wtyczek:'
+      updated: ✓ Zaktualizowano
+    reloadEnv:
+      usage: 'Użycie: /reload [mcp [now|always]|skills]'
+    rollback:
+      failedDeletes: '⚠️ Nie udało się usunąć (pozostawiono): {0}'
+      keptOversize: '↷ Pozostawiono (za duże na punkt kontrolny, brak kopii do przywrócenia): {0}'
+      keptUserEdits: '↷ Zachowano ręczne zmiany: {0}. Użyj /rollback <N> --all, by cofnąć także te zmiany.'
+      morePaths: ' (+{0} więcej)'
+  session:
+    model:
+      confirmStale: 'Nie przełączono modelu: sesja zmieniła się przed zatwierdzeniem. Uruchom /model ponownie.'
+      confirmTitle: Potwierdź przełączenie na model {0}
+      deferredRefused: Nie udało się przełączyć na model {0} ({1}); pozostaje bieżący model
+    usage:
+      cacheCold: 'Pamięć podręczna promptu: nieaktywna (przy następnej wiadomości cały prompt zostanie przetworzony od nowa)'
+      cacheLive: 'Pamięć podręczna promptu: aktywna, pozostało {0}'
+  topup:
+    billingUsage: 'Użycie: /billing [topup|upgrade]'
+  wake:
+    notSavedInConfig: 'Nie udało się zapisać ustawienia: {0}'
+    reason:
+      disabledElsewhere: Wyłączono w innym interfejsie
+status:
+  cacheCold: ○ nieaktywna
+  cacheLive: ● aktywna
+userMessages:
+  rpc:
+    launchCredentialsChanged: 'Nie wykonano operacji: klucz API użyty do rozpoczęcia czatu zmieniono lub usunięto. Czat nie zmienia klucza automatycznie. Wpisz /new, aby rozpocząć nowy czat z bieżącym kluczem.'
+    methodUnavailable: 'Nie wykonano operacji: ten backend Hermesa nie udostępnia metody {0}.'
+    sessionHasChildren: Nie usunięto czatu, bo usunęłoby to też jego sesje podrzędne (np. sesje podagentów).
+    sessionReadOnly: 'Wiadomość nie została przetworzona: Hermes może wyświetlić historię tego czatu, ale nie może go kontynuować. Rozpocznij nowy czat poleceniem /new.'
+    shellBackendRefused: 'Nie wykonano polecenia: polecenia z ! działają na hoście gateway, a backend terminala tej sesji to {0}. Poproś agenta o wykonanie polecenia — jego terminal działa w {0}.'
+    shellBackendRefusedUnnamed: 'Nie wykonano polecenia: polecenia z ! działają na hoście gateway, a terminal tej sesji nie działa lokalnie. Poproś agenta o wykonanie polecenia.'
+  turn:
+    code:
+      dataPolicyDenied:
+        hint: Użyj /model, aby wybrać model, który nie trenuje na Twoich danych, lub /new, aby rozpocząć nowy czat.
+        title: Ten model może trenować na Twoich danych, a czat zawiera wynik z połączonej aplikacji
+      localRuntimeUnavailable:
+        hint: Spróbuj ponownie poleceniem /retry, gdy serwer ruszy, lub zmień model poleceniem /model.
+        hintNoRetry: Uruchom lokalny serwer modeli (w aplikacji Hermes Desktop lub przez `hermes model` → Modele lokalne) albo zmień model poleceniem /model.
+        title: Lokalny serwer modeli nie działa

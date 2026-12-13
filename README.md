@@ -8,9 +8,12 @@ over its bundled English:
 
 | File | Surface | Source it mirrors | Keys |
 |---|---|---|---|
-| `locales/pl.yaml` | core (Python `t()`: approval prompts, gateway/slash replies, CLI, tips, tool verbs…) | `locales/en.yaml` | 3426 / 3426 |
-| `locales/pl.desktop.yaml` | Hermes Desktop | `apps/desktop/src/i18n/en.ts` (`locales/_keys.desktop.json`) | 4862 / 4878 (16 skipped, see below) |
-| `locales/pl.tui.yaml` | Hermes TUI (`hermes --tui`) | `ui-tui/src/i18n/en.ts` (`locales/_keys.tui.json`) | 1250 / 1250 |
+| `locales/pl.yaml` | core (Python `t()`: approval prompts, gateway/slash replies, CLI, tips, tool verbs…) | `locales/en.yaml` | 3586 / 3586 (+98 legacy) |
+| `locales/pl.desktop.yaml` | Hermes Desktop | `apps/desktop/src/i18n/en.ts` + the redesigned shell's copy modules (`locales/_keys.desktop.json`) | 7530 / 7536 (+162 legacy, 6 skipped — see below) |
+| `locales/pl.tui.yaml` | Hermes TUI (`hermes --tui`) | `ui-tui/src/i18n/en.ts` (`locales/_keys.tui.json`) | 1465 / 1465 (+10 legacy) |
+
+*Legacy* keys are translations the newest catalogs dropped but the currently published `hermes-agent:latest`
+image still renders (`settings.plugins.*` and friends); a newer build ignores them, so the pack serves both.
 
 ## Install
 
@@ -53,13 +56,11 @@ To go back: `hermes config set display.language en`; to remove: `hermes plugins 
 
 ### Not translated (fall back to English)
 
-16 Desktop entries cannot be expressed as a positional string and are intentionally absent from
-`pl.desktop.yaml` (the app shows English for them): editorial intro content (`intro.custom`), array/object leaves
-(`composer.newSessionPlaceholders`, `composer.followUpPlaceholders`, `sidebar.projects.branchOff`), identity
-pass-throughs (`settings.vault.identifierShown`, `commandCenter.maintenance.bytes`, `rightSidebar.folderTip`) and
-boolean-toggle labels (`skills.toggleToolset`, `settings.model.moaReferenceToggle`, `commandCenter.pets.toggleFailed`,
-`webhooks.toggleFailed`, `sidebar.projects.toggle`, `desktop.yoloSystem`, `ui.sidebar.toggle`,
-`settings.plugins.installModal.skillsReady`, `statusStack.control.gateLastExit`).
+6 Desktop entries cannot be expressed in a pack and are intentionally absent from `pl.desktop.yaml` (the app
+shows English for them): array leaves, which have no text form — `composer.newSessionPlaceholders`,
+`composer.followUpPlaceholders`, `composer.portalPlaceholders`, `settings.backup.replaces`,
+`settings.backup.keeps` — and `redesign.portalBranch.branchedFrom.after`, whose English value is the empty
+string.
 
 ## Validation
 
